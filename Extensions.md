@@ -6,4 +6,4 @@ There are several kinds of extensions:
  * REPL mods (eg participating in `:caught` or `:print`)
  * others?
 
-Orthogonal to that is how code is loaded (blob, side-loading etc.) and how it is munged.
+Orthogonal to that is how code is loaded (blob, [[side-loading]] etc.) and how it is [[munged|Namespace munging]].
