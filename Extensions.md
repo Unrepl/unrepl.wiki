@@ -1,4 +1,4 @@
-Unrepl has no extension mechanism for now. The protocol itself is very open but, short of fork the impl and create a new blob, there's no way to extend the implementation.
+Unrepl has no extension mechanism for now. The protocol itself is very open, but short of forking the implementation and creating a new blob, there's no way to extend the implementation.
 
 There are several kinds of extensions:
 
