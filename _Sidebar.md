@@ -3,3 +3,4 @@
  * [[Extensions]]
  * [[Namespace Munging]]
  * [[Side-loading]]
+ * [[Muxin]]
