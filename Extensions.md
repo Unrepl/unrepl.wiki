@@ -1,0 +1,9 @@
+Unrepl has no extension mechanism for now. The protocol itself is very open but, short of fork the impl and create a new blob, there's no way to extend the implementation.
+
+There are several kinds of extensions:
+
+ * new tooling commands (completion for example) that don't interact with the user REPL streams
+ * REPL mods (eg participating in `:caught` or `:print`)
+ * others?
+
+Orthogonal to that is how code is loaded (blob, side-loading etc.) and how it is munged.
