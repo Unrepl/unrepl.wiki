@@ -7,3 +7,5 @@ There are several kinds of extensions:
  * others?
 
 Orthogonal to that is how code is loaded (blob, [[side-loading]] etc.) and how it is [[munged|Namespace munging]].
+
+A possibility to extend unrepl would be exposing a stable var to start a nested unrepl with slightly modified options. This could maybe make for a small yet powerful API (compared to, for example, a lot of `register-this-and-that!`).
