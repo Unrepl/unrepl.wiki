@@ -2,7 +2,7 @@ Welcome to the unrepl design notes!
 
 # What does unrepl stands for?
 
-No idea, it came out of a discussion between Paulus and Christophe. Apocryphal interpretations include: Unlike Nrepl, UNified/UNiform repl, etc. It started in a directory named `richrepl` both because it enables richer interaction but also because it was inspired by Rich Hickey's messages about the socket repl.
+No idea, it came out of a discussion between Paulus and Christophe. Apocryphal interpretations include: Unlike Nrepl, UNified/UNiform repl, unicorn repl, undead repl, underspecified repl, etc. It started in a directory named `richrepl` both because it enables richer interaction but also because it was inspired by Rich Hickey's messages about the socket repl.
 
 # unrepl means different things to different people
 
