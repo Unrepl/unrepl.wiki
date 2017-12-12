@@ -4,3 +4,4 @@
  * [[Namespace Munging]]
  * [[Side-loading]]
  * [[Muxin]]
+ * [[CljsJs]]
